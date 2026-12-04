@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research Maps</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--ink:#141922;--ink2:#4a5363;--muted:#77818f;--rule:#dde2e9;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#11141a;--surface:#191d25;--ink:#eceef2;--ink2:#b7bdc9;--muted:#8892a1;--rule:#2b313b;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 "IBM Plex Sans KR",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
+h1{font:600 clamp(28px,5vw,40px)/1.1 "Space Grotesk","IBM Plex Sans KR",sans-serif;margin:0}
+p{color:var(--ink2);max-width:62ch}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:18px 20px;margin-top:24px}
+.card h2{margin:0 0 4px;font-size:18px}
+.card a{color:var(--ink)}
+.links{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-weight:500}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Research Maps</h1>
+<p>기술 분야가 어떻게 발전했는지를 보여 주는 계보 지도입니다. 점 하나는 결과 하나, 선 하나는 앞의 결과가 뒤의 결과를 가능하게 했다는 출처가 있는 연결입니다. 모두 문헌 전체가 아닌 선정본입니다.</p>
+<div class="card">
+<h2>고성능 CPU 코어 계보 지도</h2>
+<p>1959년 Stretch부터 2026년까지, 파이프라인·비순차 실행·예측·캐시·ISA·평가 도구·전력과 보안·출시 코어 132개 결과를 8개 분야로 나눈 지도입니다.</p>
+<div class="links"><a href="cpu/">지도</a><a href="cpu/anim.html">흐름 애니메이션·발표 모드</a></div>
+</div>
+<p><small>2026년 12월 기준.</small></p>
+</main>
+</body>
+</html>
